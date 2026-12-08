@@ -1,0 +1,6 @@
+원본 bmp 40장을 아래처럼 넣으세요 (촬영 폴더 turntable 안의 내용을 그대로 복사).
+
+data/SAMPLE_20261207183903881_6turntable_one_IMG0~12.bmp               빈 회전판 13장
+data/SAMPLE_20261207184220205_6turntable_one_IMG0~12.bmp               큰 블록 13장
+data/SAMPLE_20261207185531468_6turntable_one_IMG12.bmp                 크롬볼 1장
+data/small_object/SAMPLE_20261207185240897_6turntable_one_IMG0~12.bmp  작은 물체 13장
